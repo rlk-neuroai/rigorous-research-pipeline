@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "entries": {
+    "example2024foundational": {
+      "verified": true,
+      "title": "Example Foundational Paper Title",
+      "authors": ["Jane Doe", "John Smith"],
+      "year": 2024,
+      "doi": "10.0000/jrr.2024.001",
+      "key_claim_supported": "Placeholder entry demonstrating schema; replace during /curate-lit.",
+      "abstract_snippet": "Replace with verified primary abstract or exact quote."
+    }
+  }
+}

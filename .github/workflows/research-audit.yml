@@ -1,0 +1,21 @@
+name: Research Provenance & Manuscript Verification
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify-provenance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Verify Citations, Artifacts & Evidence Pointers
+        run: |
+          python3 scripts/verify_manuscript.py
